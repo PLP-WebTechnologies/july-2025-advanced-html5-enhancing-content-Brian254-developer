@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Multisection HTML</title>
+</head>
+<body>
+  <div>
+    <h3>My favourite programming languages</h3>
+  <ul type="disc">
+    <li>Python</li>
+    <li>JavaScript</li>
+    <li>Java</li>
+    <li>C++</li>
+  </ul>
+  </div>
+  <div>
+    <h3>Various Types of Databases</h3>
+    <ol type="I">
+      <li>MongoDB</li>
+      <li>PostgreSQL</li>
+      <li>MySQL</li>
+      <li>SQLite</li>
+      <li>Firebase</li>
+
+    </ol>
+  </div>
+  <div>
+    <table border="1" cellpadding="10" cellspacing="0">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Country</th>
+          <th>Occupation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Brian Wachira</td>
+          <td>20 years</td>
+          <td>Kenya</td>
+          <td>Software Developer</td>
+        </tr>
+        <tr>
+          <td>Martin Mwangi</td>
+          <td>19 years</td>
+          <td>Kenya</td>
+          <td>Data Scientist</td>
+        </tr>
+        <tr>
+          <td>Kadra Dedra</td>
+          <td>20 years</td>
+          <td>Nigeria</td>
+          <td>Web Developer</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div>
+    <h3>Embedding Images</h3>
+    <img src="https://tse4.mm.bing.net/th/id/OIP.Ekf6C5SVHZ7tBIYhbmV09AHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Front image" width="422" height="230">
+  </div>
+  <div>
+    <h3>Embedding Videos</h3>
+    <video width="320" height="240" controls>
+      <source src="https://youtu.be/_iK9_66Tdo4" type="video/mp4">
+      Your browser does not support the video tag.
+ 
+  </div> 
+  <div>
+    <h3>User Imputs</h3>
+    <form action="#" method="post" autocomplete="on">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Brian Githinji Wachira" required><br><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="example@gmail.com" required><br><br>
+
+      <label for="phone">Mobile number:</label>
+      <input type="tel" name="phone" id="phone" pattern="\d{3}-\d{3}-\d{4}" placeholder="123-456-7890" required><br><br>
+
+      <label for="gender">Gender:</label>
+      <select name="gender" id="gender" required>
+        <option value="">--Select gender--</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="prefer not to say">Prefer not to Say</option>
+      </select><br><br>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required><br><br>
+
+      <label for="experience">Years of experience:</label>
+      <input type="number" id="experience" name="experience" min="2" max="50" required><br><br>
+
+      <label for="bio">Bio:</label>
+      <textarea name="bio" id="bio" placeholder="tell us more about yourself" cols="30" rows="5" required></textarea><br><br>
+
+      <input type="submit" value="Submit">
+
+    </form>
+  </div>
+    
+</body>
+</html>
